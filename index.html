@@ -146,7 +146,7 @@
     </div>
   </div>
 
-  <p class="lede">I build <em>AI/LLM tools, automation and Linux systems</em> — voice agents, evaluation harnesses, developer tooling. 18 years in IT, from my first 2D game engine to LLM pipelines.</p>
+  <p class="lede">I build <em>AI/LLM tools, automation and Linux systems</em> — voice agents, model evaluation tools, developer tooling. 18 years in IT, from my first 2D game engine to LLM apps.</p>
 
   <div class="stats">
     <span><b>18</b> years in IT</span>
@@ -173,60 +173,60 @@
 
         <div class="proj"><div class="idx">01</div><div>
           <h3>dsh-voice</h3>
-          <div class="one">Voice-call plugin for the DeepSeek Harness — a real phone-call UI inside a coding agent.</div>
+          <div class="one">Voice-call plugin for the DeepSeek Harness — a phone-call interface for an AI coding assistant.</div>
           <ul>
-            <li>Own turn-taking state machine + energy VAD; barge-in under 150 ms</li>
-            <li>Local STT/TTS sidecars (faster-whisper + Supertonic 3)</li>
-            <li>~301 tests · Stryker mutation gates · MIT</li>
+            <li>Speech detection and conversation flow; interruption answered in under 150 ms</li>
+            <li>Local speech recognition and synthesis (faster-whisper + Supertonic 3)</li>
+            <li>~301 tests · mutation tests · MIT</li>
           </ul>
           <div class="tags">TypeScript · React · Python · WebSocket</div>
         </div></div>
 
         <div class="proj"><div class="idx">02</div><div>
           <h3>voice-companion</h3>
-          <div class="one">Desktop voice companion — an always-on-top orb that talks to a local Hermes agent.</div>
+          <div class="one">Desktop voice companion — a small always-on-top overlay that talks to a local Hermes agent.</div>
           <ul>
-            <li>Electron + React orb UI, voice loop ported from dsh-voice</li>
-            <li>468 tests · 63 machine-checkable oracle pins</li>
+            <li>Electron + React overlay UI, voice loop ported from dsh-voice</li>
+            <li>468 tests · 63 automated Hermes contract checks</li>
           </ul>
           <div class="tags">Electron · React · TypeScript</div>
         </div></div>
 
         <div class="proj"><div class="idx">03</div><div>
           <h3>conductor</h3>
-          <div class="one">Voice-first orchestrator: one brain conversation per project, work split across parallel sessions.</div>
+          <div class="one">Voice-first orchestrator: one steering conversation per project, work split across parallel sessions.</div>
           <ul>
-            <li>Shared-folder super-session + session grid; six brain tools; registry.sqlite (WAL)</li>
-            <li>87 tests · Stryker gates ≥ 80 / 90 / 80</li>
+            <li>Shared project folder + all-sessions view; six steering tools; SQLite database</li>
+            <li>87 tests · mutation-score thresholds ≥ 80 / 90 / 80</li>
           </ul>
           <div class="tags">TypeScript · Node · SQLite</div>
         </div></div>
 
         <div class="proj"><div class="idx">04</div><div>
           <h3>highlight-cutter</h3>
-          <div class="one">Video-highlight suite for YouTubers — a pure-stdlib Python selection and budget core.</div>
+          <div class="one">Tool for YouTubers to pick the best video moments — pure Python, no external libraries.</div>
           <ul>
-            <li>1 398 tests · 7/7 oracles · mutmut 93.0% mutation score</li>
-            <li>Ingest → frames → profile → scoring → render → coherence</li>
+            <li>1 398 tests · 7/7 criteria · 93.0% mutation score</li>
+            <li>Load → frames → profile → scoring → render → coherence</li>
           </ul>
           <div class="tags">Python · Electron (planned)</div>
         </div></div>
 
         <div class="proj"><div class="idx">05</div><div>
           <h3>kiosk</h3>
-          <div class="one">Daily niche magazine pipeline: RSS + YouTube → clustering → scoring → LLM editorial → FastAPI.</div>
+          <div class="one">Daily niche magazine: RSS + YouTube → topic grouping → scoring → LLM editing → FastAPI.</div>
           <ul>
-            <li>291/291 tests, cold-boot verified · judge–verify–regen loop</li>
-            <li>Celery · SQLite · budget guard</li>
+            <li>291/291 tests, verified after reboot · judge–verify–fix loop</li>
+            <li>Celery · SQLite · cost cap</li>
           </ul>
           <div class="tags">Python · FastAPI · Celery</div>
         </div></div>
 
         <div class="proj"><div class="idx">06</div><div>
           <h3>TasteBench</h3>
-          <div class="one">Open-source benchmark measuring LLM “taste” — decisions under ambiguity in a real codebase.</div>
+          <div class="one">Open-source benchmark of LLM “taste” — decisions in ambiguous situations in a real project.</div>
           <ul>
-            <li>User-simulator + tested model + agent-as-judge, 5 dimensions, median of 3 runs</li>
+            <li>User simulator + tested model + agent as judge, 5 dimensions, median of 3 runs</li>
             <li>148/148 tests · 15 task definitions</li>
           </ul>
           <div class="tags">Python · benchmark design</div>
@@ -261,7 +261,7 @@
     <div>
       <h2>Stack</h2>
       <div class="stack">
-        <div><h4>AI / LLM</h4><p>LLM · AI agents · voice agents · prompt engineering · evaluation</p></div>
+        <div><h4>AI / LLM</h4><p>LLM · AI agents · voice agents · prompt design · model evaluation</p></div>
         <div><h4>Languages</h4><p>Python · C# · TypeScript · Bash · SQL</p></div>
         <div><h4>Systems</h4><p>Linux · Windows Server · Podman · Git · FastAPI · pytest</p></div>
         <div><h4>Data</h4><p>SQLite · PostgreSQL · MySQL</p></div>
@@ -283,13 +283,13 @@
     <div>
       <h2>Open source</h2>
       <ul class="plain">
-        <li><a href="https://github.com/Rybens92/quality-gauntlet">quality-gauntlet</a> <span class="d">— AI coding agent skills that enforce a verification pipeline</span></li>
-        <li><a href="https://github.com/Rybens92/autonomy-hermes-system">autonomy-hermes-system</a> <span class="d">— an autonomous agent fleet framework</span></li>
-        <li><a href="https://github.com/Rybens92/pi-pipelines">pi-pipelines</a> <span class="d">— declarative YAML agent loops with review gates</span></li>
-        <li><a href="https://github.com/Rybens92/pluton">pluton</a> <span class="d">— dream memory for Hermes Agent: wiki + LLM consolidation</span></li>
+        <li><a href="https://github.com/Rybens92/quality-gauntlet">quality-gauntlet</a> <span class="d">— rules for AI coding agents that enforce step-by-step verification</span></li>
+        <li><a href="https://github.com/Rybens92/autonomy-hermes-system">autonomy-hermes-system</a> <span class="d">— a framework for autonomous agent fleets</span></li>
+        <li><a href="https://github.com/Rybens92/pi-pipelines">pi-pipelines</a> <span class="d">— agent loops described in YAML with review checkpoints</span></li>
+        <li><a href="https://github.com/Rybens92/pluton">pluton</a> <span class="d">— dream memory for Hermes Agent: wiki knowledge base + LLM clean-up</span></li>
         <li><a href="https://github.com/Rybens92/llama-installer">llama-installer</a> <span class="d">— llama.cpp binaries for every platform</span></li>
-        <li><a href="https://github.com/Rybens92/typed-gguf">typed-gguf</a> <span class="d">— typed decisions (choice / score / yes-no) from local models</span></li>
-        <li><a href="https://github.com/Rybens92/docs-to-llm.txt_generator">docs-to-llm.txt_generator</a> <span class="d">— docs → LLM-consumable text</span></li>
+        <li><a href="https://github.com/Rybens92/typed-gguf">typed-gguf</a> <span class="d">— structured answers from local models (choice / score / yes-no)</span></li>
+        <li><a href="https://github.com/Rybens92/docs-to-llm.txt_generator">docs-to-llm.txt_generator</a> <span class="d">— docs → text an LLM can read</span></li>
       </ul>
     </div>
   </section>
@@ -320,7 +320,7 @@
     </div>
   </div>
 
-  <p class="lede">Buduję <em>narzędzia AI/LLM, automatyzacje i systemy Linux</em> — agentów głosowych, harnessy ewaluacyjne, narzędzia dla programistów. 18 lat w IT: od pierwszego silnika 2D do pipeline'ów LLM.</p>
+  <p class="lede">Buduję <em>narzędzia AI/LLM, automatyzacje i systemy Linux</em> — agentów głosowych, systemy oceny modeli, narzędzia dla programistów. 18 lat w IT: od pierwszego silnika 2D do aplikacji z LLM.</p>
 
   <div class="stats">
     <span><b>18</b> lat w IT</span>
@@ -335,7 +335,7 @@
       <h2>O mnie</h2>
       <p>W IT działam od 2008 roku — hobbystyczne programowanie, pierwsze silniki gier 2D, potem serwis tachografów, analiza IT i wreszcie inżynieria AI/LLM.</p>
       <p>W PTH TRANSHAND (2016–2026) kalibrowałem, instalowałem i diagnozowałem tachografy cyfrowe i inteligentne, prowadziłem dokumentację techniczną i zbudowałem dwie wewnętrzne aplikacje automatyzujące procesy dla dwóch różnych działów. W 2020 roku pracowałem jako Analityk IT w AdBork (LAN, serwery Windows, wsparcie, raporty i analizy finansowe).</p>
-      <p>Od 2022 roku — od premiery ChatGPT — zajmuję się AI: agentami, automatyzacją LLM i modelami open-weight (DeepSeek, Qwen, Mistral, GPT) uruchamianymi lokalnie na własnym sprzęcie. W 2025 roku ukończyłem Uniwersytet Zielonogórski (inżynier BHP) — praca dyplomowa: praktyczne wykorzystanie AI w interpretacji przepisów BHP — oraz kurs „AI Agents” Hugging Face.</p>
+      <p>Od 2022 roku — od premiery ChatGPT — zajmuję się AI: agentami, automatyzacją LLM i modelami z otwartymi wagami (DeepSeek, Qwen, Mistral, GPT) uruchamianymi lokalnie na własnym sprzęcie. W 2025 roku ukończyłem Uniwersytet Zielonogórski (inżynier BHP) — praca dyplomowa: praktyczne wykorzystanie AI w interpretacji przepisów BHP — oraz kurs „AI Agents” Hugging Face.</p>
     </div>
   </section>
 
@@ -347,63 +347,63 @@
 
         <div class="proj"><div class="idx">01</div><div>
           <h3>dsh-voice</h3>
-          <div class="one">Wtyczka rozmów głosowych do DeepSeek Harness — prawdziwy interfejs połączenia telefonicznego wewnątrz agenta kodującego.</div>
+          <div class="one">Wtyczka rozmów głosowych do DeepSeek Harness — telefoniczna rozmowa z asystentem AI piszącym kod.</div>
           <ul>
-            <li>Własna maszyna stanów turn-taking + energy VAD; barge-in poniżej 150 ms</li>
-            <li>Lokalne STT/TTS (faster-whisper + Supertonic 3)</li>
-            <li>~301 testów · bramki mutacyjne Stryker · MIT</li>
+            <li>Wykrywanie mowy i płynna rozmowa; przerwanie odpowiedzi poniżej 150 ms</li>
+            <li>Lokalne rozpoznawanie i synteza mowy (faster-whisper + Supertonic 3)</li>
+            <li>~301 testów · testy mutacyjne · MIT</li>
           </ul>
           <div class="tags">TypeScript · React · Python · WebSocket</div>
         </div></div>
 
         <div class="proj"><div class="idx">02</div><div>
           <h3>voice-companion</h3>
-          <div class="one">Desktopowy towarzysz głosowy — orba zawsze na wierzchu, która rozmawia z lokalnym agentem Hermes.</div>
+          <div class="one">Desktopowy towarzysz głosowy — nakładka zawsze na wierzchu, która rozmawia z lokalnym agentem Hermes.</div>
           <ul>
-            <li>Electron + React, pętla głosowa przeportowana z dsh-voice</li>
-            <li>468 testów · 63 maszynowo sprawdzalne oracle pins</li>
+            <li>Electron + React, pętla głosowa z dsh-voice</li>
+            <li>468 testów · 63 automatyczne sprawdzenia kontraktu z Hermesem</li>
           </ul>
           <div class="tags">Electron · React · TypeScript</div>
         </div></div>
 
         <div class="proj"><div class="idx">03</div><div>
           <h3>conductor</h3>
-          <div class="one">Orkiestrator głosowy: jedna rozmowa „mózgu” na projekt, praca rozdzielona między równoległe sesje.</div>
+          <div class="one">Orkiestrator głosowy: jedna rozmowa sterująca na projekt, praca rozdzielona między równoległe sesje.</div>
           <ul>
-            <li>Wspólny folder super-sesji + siatka sesji; sześć narzędzi mózgu; registry.sqlite (WAL)</li>
-            <li>87 testów · bramki Stryker ≥ 80 / 90 / 80</li>
+            <li>Wspólny folder projektu + podgląd wszystkich sesji; sześć narzędzi sterujących; baza SQLite</li>
+            <li>87 testów · progi testów mutacyjnych ≥ 80 / 90 / 80</li>
           </ul>
           <div class="tags">TypeScript · Node · SQLite</div>
         </div></div>
 
         <div class="proj"><div class="idx">04</div><div>
           <h3>highlight-cutter</h3>
-          <div class="one">Zestaw do highlightów wideo dla youtuberów — rdzeń selekcji i budżetu w czystym Pythonie (stdlib).</div>
+          <div class="one">Narzędzie dla youtuberów do wybierania najlepszych fragmentów filmów — czysty Python (bez bibliotek).</div>
           <ul>
-            <li>1 398 testów · 7/7 oracles · mutmut 93,0%</li>
-            <li>Ingest → klatki → profil → scoring → render → spójność</li>
+            <li>1 398 testów · 7/7 kryteriów · testy mutacyjne 93,0%</li>
+            <li>Wczytanie → klatki → profil → ocena → render → spójność</li>
           </ul>
           <div class="tags">Python · Electron (planowany)</div>
         </div></div>
 
         <div class="proj"><div class="idx">05</div><div>
           <h3>kiosk</h3>
-          <div class="one">Codzienny pipeline magazynu niszowego: RSS + YouTube → klastrowanie → scoring → redakcja LLM → FastAPI.</div>
+          <div class="one">Codzienny magazyn niszowy: RSS + YouTube → grupowanie → ocena → redakcja LLM → FastAPI.</div>
           <ul>
-            <li>291/291 testów, cold-boot zweryfikowany · pętla judge–verify–regen</li>
-            <li>Celery · SQLite · budżetowy guard</li>
+            <li>291/291 testów, sprawdzone po restarcie · pętla oceń–zweryfikuj–popraw</li>
+            <li>Celery · SQLite · limit kosztów</li>
           </ul>
           <div class="tags">Python · FastAPI · Celery</div>
         </div></div>
 
         <div class="proj"><div class="idx">06</div><div>
           <h3>TasteBench</h3>
-          <div class="one">Otwarty benchmark mierzący „taste” LLM — decyzje w warunkach niejednoznaczności w prawdziwym repo.</div>
+          <div class="one">Otwarty benchmark „taste” LLM — decyzje w niejasnych sytuacjach w prawdziwym projekcie.</div>
           <ul>
-            <li>Symulator użytkownika + model testowany + agent jako sędzia, 5 wymiarów, mediana z 3 przebiegów</li>
+            <li>Symulator użytkownika + testowany model + agent jako sędzia, 5 wymiarów, mediana z 3 przebiegów</li>
             <li>148/148 testów · 15 zadań</li>
           </ul>
-          <div class="tags">Python · benchmark design</div>
+          <div class="tags">Python · projekt benchmarku</div>
         </div></div>
 
         <p class="note">Kod tych projektów jest lokalny — omówienie na życzenie. Publiczne repozytoria poniżej.</p>
@@ -435,7 +435,7 @@
     <div>
       <h2>Stack</h2>
       <div class="stack">
-        <div><h4>AI / LLM</h4><p>LLM · agenci AI · agenci głosowi · prompt engineering · ewaluacja</p></div>
+        <div><h4>AI / LLM</h4><p>LLM · agenci AI · agenci głosowi · projektowanie promptów · ocena modeli</p></div>
         <div><h4>Języki</h4><p>Python · C# · TypeScript · Bash · SQL</p></div>
         <div><h4>Systemy</h4><p>Linux · Windows Server · Podman · Git · FastAPI · pytest</p></div>
         <div><h4>Dane</h4><p>SQLite · PostgreSQL · MySQL</p></div>
@@ -457,13 +457,13 @@
     <div>
       <h2>Open source</h2>
       <ul class="plain">
-        <li><a href="https://github.com/Rybens92/quality-gauntlet">quality-gauntlet</a> <span class="d">— umiejętności agentów AI wymuszające pipeline weryfikacji</span></li>
-        <li><a href="https://github.com/Rybens92/autonomy-hermes-system">autonomy-hermes-system</a> <span class="d">— framework autonomicznej floty agentów</span></li>
-        <li><a href="https://github.com/Rybens92/pi-pipelines">pi-pipelines</a> <span class="d">— deklaratywne pętle agentowe w YAML z bramkami review</span></li>
-        <li><a href="https://github.com/Rybens92/pluton">pluton</a> <span class="d">— „dream memory” dla Hermes Agent: baza wiedzy wiki + konsolidacja LLM</span></li>
-        <li><a href="https://github.com/Rybens92/llama-installer">llama-installer</a> <span class="d">— instalator binarek llama.cpp na różne platformy</span></li>
-        <li><a href="https://github.com/Rybens92/typed-gguf">typed-gguf</a> <span class="d">— typowane decyzje (choice / score / yes-no) z lokalnych modeli</span></li>
-        <li><a href="https://github.com/Rybens92/docs-to-llm.txt_generator">docs-to-llm.txt_generator</a> <span class="d">— dokumentacja → tekst dla LLM</span></li>
+        <li><a href="https://github.com/Rybens92/quality-gauntlet">quality-gauntlet</a> <span class="d">— zasady dla agentów AI wymuszające weryfikację każdego kroku</span></li>
+        <li><a href="https://github.com/Rybens92/autonomy-hermes-system">autonomy-hermes-system</a> <span class="d">— szkielet autonomicznej floty agentów</span></li>
+        <li><a href="https://github.com/Rybens92/pi-pipelines">pi-pipelines</a> <span class="d">— pętle agentowe opisane w YAML z kontrolą wyników</span></li>
+        <li><a href="https://github.com/Rybens92/pluton">pluton</a> <span class="d">— „pamięć senna” agenta Hermes: wiki + porządkowanie przez LLM</span></li>
+        <li><a href="https://github.com/Rybens92/llama-installer">llama-installer</a> <span class="d">— instalator llama.cpp dla różnych systemów</span></li>
+        <li><a href="https://github.com/Rybens92/typed-gguf">typed-gguf</a> <span class="d">— ustrukturyzowane odpowiedzi lokalnych modeli (wybór / ocena / tak–nie)</span></li>
+        <li><a href="https://github.com/Rybens92/docs-to-llm.txt_generator">docs-to-llm.txt_generator</a> <span class="d">— dokumentacja → tekst zrozumiały dla LLM</span></li>
       </ul>
     </div>
   </section>
